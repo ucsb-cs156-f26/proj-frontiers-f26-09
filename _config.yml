@@ -23,4 +23,4 @@ repo_name: "TBD"
 repo: ucsb-cs156-f26/proj-frontiers-f26-09
 owner: ucsb-cs156-f26
 repo_name: proj-frontiers-f26-09
-pull_requests: [{"author":{"id":"U_kgDOCxQ66g","is_bot":false,"login":"avash124","name":""},"headRefName":"10-av-add-the-course-creator-subissue5","number":55,"title":"Fix edge case with undefined instructor behavior and The course's instructor can no longer be deleted from the course's staff list, and a course whose only staff member is its instructor can still be deleted(#41)","url":"https://github.com/ucsb-cs156-f26/proj-frontiers-f26-09/pull/55"}]
+pull_requests: [{"author":{"id":"U_kgDOCxQ66g","is_bot":false,"login":"avash124","name":""},"backend":true,"frontend":true,"frontendSrc":true,"headRefName":"10-av-add-the-course-creator-subissue5","number":55,"title":"Fix edge case with undefined instructor behavior and The course's instructor can no longer be deleted from the course's staff list, and a course whose only staff member is its instructor can still be deleted(#41)","url":"https://github.com/ucsb-cs156-f26/proj-frontiers-f26-09/pull/55"}]
